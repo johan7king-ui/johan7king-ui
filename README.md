@@ -28,17 +28,13 @@ I don't build average. Every project starts from a **core that works on a real d
 | Project | What it is | Stack |
 |---|---|---|
 | **[JUGB 185hz](https://github.com/johan7king-ui/JUGB-185hz)** | Ultimate Android game booster for high-refresh devices — overlay controls, performance modes, per-game tuning | Android · Kotlin |
-| **Shadow** | Mood-reactive music player — live animations by song mood, liquid-glass UI, anime backgrounds | Android · Windows |
-| **MIKI** | Private on-device Android AI assistant — local-first data, model routing, accessibility control | Android · AI |
-| **Null Dialer** | Custom dialer with Null God call mode and fail-open calling core | Android |
-| **VOIDNET Ω** | DNS-based network optimizer — honest latency, no fake numbers | Android · Networking |
 
 ---
 
 ## 🧠 What I Build
 
 ```text
-Android Apps        ████████████████████  gaming tools · dialers · keyboards · launchers
+Android Apps        ████████████████████  gaming tools · performance · high-refresh
 AI Agents           ██████████████████░░  research · automation · local models · routing
 Interface Design    █████████████████░░░  liquid glass · dark UI · motion · identity
 Windows Tools       ██████████████░░░░░░  desktop companions · portable builds
